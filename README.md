@@ -7,3 +7,5 @@ Static copy of the Regenesis marketing site, exported from Webflow on 2026-11-30
 - `vercel.json`: clean URLs, `/home-copy` → `/silmo` redirect.
 
 Edit the HTML directly and push to `main`; Vercel deploys automatically.
+
+Repo is public: Vercel Hobby only auto-deploys private repos owned by personal accounts.
