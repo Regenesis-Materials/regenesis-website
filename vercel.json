@@ -1,5 +1,31 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "redirects": [{ "source": "/home-copy", "destination": "/silmo", "permanent": true }]
+  "redirects": [
+    {
+      "source": "/home-copy",
+      "destination": "/silmo",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/cdn.prod.website-files.com/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/d3e54v103j8qbb.cloudfront.net/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
 }
